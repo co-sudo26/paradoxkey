@@ -16,7 +16,7 @@
 * **Custom Categories**: Organize credentials with built-in categories or create your own custom categories directly from the filter bar or credential modal.
 * **RFC 6238 2FA Authenticator Engine & Hub**: Built-in two-factor authentication with 30-second live circular countdown timers, inline token generation on credential cards, and camera/image QR code scanning.
 * **Key Derivation (PBKDF2)**: Derives 256-bit AES-GCM symmetric keys using PBKDF2 with SHA-256 and **100,000 iterations** combined with a CSPRNG 16-byte cryptographic salt.
-* **Canary Authentication & Vault Reset**: Password correctness is verified using a zero-knowledge Canary string (`"ANTIGRAVITY_VAULT_CANARY_VALID"`), with a built-in `[Reset Vault]` flow if a master password is forgotten.
+* **Canary Authentication & Vault Reset**: Password correctness is verified using a zero-knowledge Canary string (`"PARADOXKEY_VAULT_CANARY_V1_OK"`), with a built-in `[Reset Vault]` flow if a master password is forgotten.
 * **Volatile Memory Scrubbing**: Master keys are held strictly in runtime volatile memory while unlocked. On inactivity timeout (10 minutes), window blur/minimize, or manual lock, keys are actively scrubbed.
 * **WebAuthn Biometrics**: Quick-unlock using **Windows Hello** (PIN/Face) or **Android Fingerprint** without typing your master password each time.
 * **Smart Encrypted Backups**: Portable, timestamped `.json` backup archives with automatic **re-encryption** when restoring backups created under a different vault salt or older master password.
